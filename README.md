@@ -19,12 +19,12 @@ O projeto é organizado de forma modular:
 
 ```
 .
-├── main.py        # Arquivo principal que executa o sistema
+├── app.py         # Arquivo principal que executa o sistema
 ├── funcoes.py     # Módulo contendo as funções de manipulação de dados
 └── dados.txt      # Arquivo utilizado para armazenamento dos produtos
 ```
 
-* **main.py**: Responsável pelo menu principal e fluxo da aplicação.
+* **app.py**: Responsável pelo menu principal e fluxo da aplicação.
 * **funcoes.py**: Contém as funções responsáveis pelas operações CRUD.
 * **dados.txt**: Arquivo utilizado para persistência dos dados.
 
@@ -40,19 +40,25 @@ O projeto é organizado de forma modular:
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/kaykycomk/Controle-de-Estoque.git
 ```
 
 2. Acesse a pasta do projeto:
 
 ```bash
-cd seu-repositorio
+cd Controle-de-Estoque
 ```
 
-3. Execute o programa:
+3. Instale as dependências:
 
 ```bash
-python main.py
+pip install -r requirements.txt
+```
+
+4. Execute o programa:
+
+```bash
+python app.py
 ```
 
 ## 💡 Características do Projeto

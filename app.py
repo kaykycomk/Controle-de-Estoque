@@ -5,7 +5,7 @@ resetar = "\033[0m"
 branco_negrito = "\033[1;37m"
 vermelho_negrito = "\033[1;31m"
 
-os.system('cls')
+os.system("cls" if os.name == "nt" else "clear")
 
 
 def menu():
@@ -30,19 +30,19 @@ def main():
             f"{branco_negrito}Digite a opção desejada: {resetar}").upper()
 
         if op == "1":
-            os.system("cls")
+            os.system("cls" if os.name == "nt" else "clear")
             fc.pesquisar(dados)
         elif op == "2":
-            os.system("cls")
+            os.system("cls" if os.name == "nt" else "clear")
             fc.listar(dados)
         elif op == "3":
-            os.system("cls")
+            os.system("cls" if os.name == "nt" else "clear")
             fc.incluir(dados)
         elif op == "4":
-            os.system("cls")
+            os.system("cls" if os.name == "nt" else "clear")
             fc.alterar(dados)
         elif op == "5":
-            os.system("cls")
+            os.system("cls" if os.name == "nt" else "clear")
             fc.excluir(dados)
         elif op == "S":
             break
